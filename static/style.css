@@ -1,0 +1,15 @@
+body {
+    background: linear-gradient(to right, #141e30, #243b55);
+}
+
+h1 {
+    font-weight: bold;
+}
+
+input {
+    border-radius: 10px;
+}
+
+button {
+    border-radius: 10px;
+}
